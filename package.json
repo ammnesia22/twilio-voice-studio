@@ -1,0 +1,1 @@
+{"name":"ammnesia-studio-voice","private":true,"scripts":{"start":"node src/server.js","test":"node --test"},"type":"module","version":"1.0.0"}
